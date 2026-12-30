@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ru" data-type="place">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="page-type" content="place" />
+  <meta name="site-kind" content="other" />
+  <meta name="page-kind" content="place" />
+  <title>AURELIA — Дом красоты и эстетических ритуалов</title>
+  <meta name="description" content="AURELIA — премиальный салон красоты и эстетической косметологии. Авторские ритуалы, 3D-подбор ухода, ведущие стилисты." />
+
+  <!-- Google Fonts with Cyrillic support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Custom Cursor (desktop only) -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo" aria-label="AURELIA — На главную">
+        <span class="brand-mark">A</span>
+        <span class="brand-name">AURELIA</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#philosophy" class="nav-link">Философия</a>
+        <a href="#services" class="nav-link">Ритуалы</a>
+        <a href="#configurator" class="nav-link">3D-Подбор</a>
+        <a href="#masters" class="nav-link">Мастера</a>
+        <a href="#reviews" class="nav-link">Отзывы</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary open-booking-btn" data-service="Консультация">
+          Записаться
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Открыть меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Мобильная навигация">
+      <a href="#philosophy" class="mobile-nav-link">Философия</a>
+      <a href="#services" class="mobile-nav-link">Ритуалы</a>
+      <a href="#configurator" class="mobile-nav-link">3D-Подбор</a>
+      <a href="#masters" class="mobile-nav-link">Мастера</a>
+      <a href="#reviews" class="mobile-nav-link">Отзывы</a>
+      <button type="button" class="btn btn-primary open-booking-btn" data-service="Консультация">
+        Записаться на визит
+      </button>
+    </nav>
+  </div>
+
+  <main id="smooth-wrapper">
+    <!-- 1. HERO SECTION WITH 3D WEBGL -->
+    <section class="hero" id="hero">
+      <canvas id="hero-3d-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-content">
+        <div class="hero-eyebrow" data-enter>
+          <span class="eyebrow-line"></span>
+          <span>Патриаршие пруды · Москва</span>
+        </div>
+        <h1 class="hero-title" data-enter>
+          Искусство<br />
+          <em>естественного</em><br />
+          совершенства
+        </h1>
+        <p class="hero-subtitle" data-enter>
+          Пространство тихой роскоши, где авторская косметология, трихология и стилистика соединяются в персональных ритуалах красоты.
+        </p>
+        <div class="hero-cta-group" data-enter>
+          <button type="button" class="btn btn-primary btn-lg open-booking-btn" data-service="Персональный ритуал">
+            Забронировать визит
+          </button>
+          <a href="#configurator" class="btn btn-ghost btn-lg">
+            Подобрать уход
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <span>Медленный скролл</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- 2. PHILOSOPHY & METRICS -->
+    <section class="section philosophy" id="philosophy">
+      <div class="container">
+        <div class="philosophy-grid">
+          <div class="philosophy-left reveal-up">
+            <span class="section-tag">01 / Философия</span>
+            <h2 class="section-title">Красота без спешки и компромиссов</h2>
+          </div>
+          <div class="philosophy-right reveal-up">
+            <p class="lead-text">
+              Мы отказались от потокового сервиса в пользу приватных кабинетов, выверенной эстетики и формул с доказанной эффективностью. Каждый визит начинается с диагностики и завершается ощущением глубокого обновления.
+            </p>
+            <div class="metrics-row">
+              <div class="metric-item">
+                <span class="metric-value">12+</span>
+                <span class="metric-label">лет авторской практики</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-value">98%</span>
+                <span class="metric-label">гостей возвращаются снова</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-value">6</span>
+                <span class="metric-label">приватных сьютов</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SERVICES WITH 3D TILT CARDS -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-tag">02 / Ритуалы</span>
+            <h2 class="section-title">Коллекция процедур</h2>
+          </div>
+          <div class="filter-pills" role="tablist" aria-label="Категории услуг">
+            <button type="button" class="filter-pill active" data-filter="all" role="tab" aria-selected="true">Все</button>
+            <button type="button" class="filter-pill" data-filter="face" role="tab" aria-selected="false">Лицо</button>
+            <button type="button" class="filter-pill" data-filter="hair" role="tab" aria-selected="false">Волосы</button>
+            <button type="button" class="filter-pill" data-filter="body" role="tab" aria-selected="false">Тело</button>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card tilt-card reveal-up" data-category="face">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="service-card-top">
+              <span class="service-duration">90 мин</span>
+              <span class="service-price">18 500 ₽</span>
+            </div>
+            <h3 class="service-title">Клеточное сияние Cellular Glow</h3>
+            <p class="service-desc">
+              Многоступенчатая биоревитализирующая терапия с микротоковым лифтингом и крио-маской для мгновенного тонуса.
+            </p>
+            <button type="button" class="service-link open-booking-btn" data-service="Клеточное сияние Cellular Glow">
+              Выбрать ритуал →
+            </button>
+          </article>
+
+          <article class="service-card tilt-card reveal-up" data-category="hair">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="service-card-top">
+              <span class="service-duration">120 мин</span>
+              <span class="service-price">14 000 ₽</span>
+            </div>
+            <h3 class="service-title">Шёлковая реконструкция Tokio</h3>
+            <p class="service-desc">
+              Глубокое восстановление кортекса волоса фуллеренами и кератиновыми аминокислотами с укладкой.
+            </p>
+            <button type="button" class="service-link open-booking-btn" data-service="Шёлковая реконструкция Tokio">
+              Выбрать ритуал →
+            </button>
+          </article>
+
+          <article class="service-card tilt-card reveal-up" data-category="body">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="service-card-top">
+              <span class="service-duration">105 мин</span>
+              <span class="service-price">16 200 ₽</span>
+            </div>
+            <h3 class="service-title">Скульптурирующий ритуал Silhouette</h3>
+            <p class="service-desc">
+              Лимфодренажная техника в сочетании с тёплым обёртыванием на основе морских минералов и масел нероли.
+            </p>
+            <button type="button" class="service-link open-booking-btn" data-service="Скульптурирующий ритуал Silhouette">
+              Выбрать ритуал →
+            </button>
+          </article>
+
+          <article class="service-card tilt-card reveal-up" data-category="face">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="service-card-top">
+              <span class="service-duration">75 мин</span>
+              <span class="service-price">15 000 ₽</span>
+            </div>
+            <h3 class="service-title">Буккальный скульптурный массаж</h3>
+            <p class="service-desc">
+              Глубокая проработка мышечного каркаса лица, снятие гипертонуса и выраженный лифтинг овала без инъекций.
+            </p>
+            <button type="button" class="service-link open-booking-btn" data-service="Буккальный скульптурный массаж">
+              Выбрать ритуал →
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INTERACTIVE 3D RITUAL CONFIGURATOR -->
+    <section class="section configurator" id="configurator">
+      <div class="container">
+        <div class="configurator-shell reveal-up">
+          <div class="configurator-info">
+            <span class="section-tag">03 / Интерактивный инструмент</span>
+            <h2 class="section-title">3D-Подбор вашего ритуала</h2>
+            <p class="configurator-lead">
+              Настройте параметры — система мгновенно сформирует персональную программу ухода и рассчитает время визита.
+            </p>
+
+            <div class="config-controls">
+              <div class="control-group">
+                <label class="control-label">Зона фокуса</label>
+                <div class="segmented-control" id="zone-control">
+                  <button type="button" class="seg-btn active" data-zone="face">Лицо</button>
+                  <button type="button" class="seg-btn" data-zone="hair">Волосы</button>
+                  <button type="button" class="seg-btn" data-zone="body">Тело</button>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <label class="control-label" for="intensity-range">
+                  Интенсивность воздействия: <strong id="intensity-label">Сбалансированная</strong>
+                </label>
+                <input type="range" id="intensity-range" min="1" max="3" value="2" class="range-slider" />
+              </div>
+            </div>
+          </div>
+
+          <div class="configurator-preview tilt-card" id="config-preview-card">
+            <div class="preview-badge">Персональная рекомендация</div>
+            <h3 class="preview-title" id="rec-title">Клеточное сияние Cellular Glow</h3>
+            <p class="preview-desc" id="rec-desc">
+              Оптимальный баланс деликатного обновления и глубокого увлажнения для сияния кожи.
+            </p>
+            <div class="preview-meta">
+              <div>
+                <span class="meta-label">Длительность</span>
+                <strong class="meta-val" id="rec-duration">90 мин</strong>
+              </div>
+              <div>
+                <span class="meta-label">Стоимость</span>
+                <strong class="meta-val" id="rec-price">18 500 ₽</strong>
+              </div>
+            </div>
+            <button type="button" class="btn btn-primary btn-full open-booking-btn" id="rec-book-btn" data-service="Клеточное сияние Cellular Glow">
+              Записаться на эту программу
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MASTERS -->
+    <section class="section masters" id="masters">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-tag">04 / Команда</span>
+            <h2 class="section-title">Арт-директора и эксперты</h2>
+          </div>
+        </div>
+
+        <div class="masters-grid">
+          <article class="master-card tilt-card reveal-up">
+            <div class="master-avatar" style="background: linear-gradient(135deg, #e8d5ce, #c5a059);">
+              <span>АВ</span>
+            </div>
+            <h3 class="master-name">Анна Воронцова</h3>
+            <p class="master-role">Ведущий врач-косметолог</p>
+            <p class="master-bio">11 лет опыта в эстетической медицине, специалист по неинвазивному омоложению.</p>
+          </article>
+
+          <article class="master-card tilt-card reveal-up">
+            <div class="master-avatar" style="background: linear-gradient(135deg, #d7cfc7, #8c7a6b);">
+              <span>МК</span>
+            </div>
+            <h3 class="master-name">Марк Калинин</h3>
+            <p class="master-role">Арт-директор по волосам</p>
+            <p class="master-bio">Стажировался в Милане и Париже. Автор техники невесомого окрашивания AirSilk.</p>
+          </article>
+
+          <article class="master-card tilt-card reveal-up">
+            <div class="master-avatar" style="background: linear-gradient(135deg, #ede0d4, #b08968);">
+              <span>ЕС</span>
+            </div>
+            <h3 class="master-name">Елена Соколова</h3>
+            <p class="master-role">Мастер холистического ухода</p>
+            <p class="master-bio">Эксперт по скульптурному массажу лица и ароматерапевтическим спа-ритуалам.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. REVIEWS -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-tag">05 / Впечатления</span>
+            <h2 class="section-title">Слова наших гостей</h2>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <blockquote class="review-card reveal-up">
+            <p class="review-text">
+              «Редкое место в Москве, где эстетика пространства полностью совпадает с уровнем мастеров. После ритуала Cellular Glow кожа выглядит отдохнувшей даже без макияжа.»
+            </p>
+            <footer class="review-author">
+              <strong>Виктория Л.</strong> · Архитектор
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card reveal-up">
+            <p class="review-text">
+              «Очень ценю приватность и отсутствие суеты. Медленный ритм, внимание к деталям и потрясающий результат от реконструкции волос.»
+            </p>
+            <footer class="review-author">
+              <strong>Екатерина М.</strong> · Основатель бренда одежды
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">AURELIA</span>
+        <p>Москва, район Патриарших прудов · Ежедневно с 10:00 до 22:00</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:concierge@aurelia-atelier.example">concierge@aurelia-atelier.example</a>
+        <span>© 2026 AURELIA Atelier</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal-backdrop" id="booking-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Закрыть окно">✕</button>
+      <span class="section-tag">Онлайн-запись</span>
+      <h2 class="modal-title" id="modal-title">Бронирование визита</h2>
+      <form id="booking-form" class="booking-form">
+        <div class="form-group">
+          <label for="booking-service">Выбранный ритуал</label>
+          <input type="text" id="booking-service" name="service" readonly />
+        </div>
+        <div class="form-group">
+          <label for="booking-name">Ваше имя</label>
+          <input type="text" id="booking-name" name="name" placeholder="Например, Анастасия" required />
+        </div>
+        <div class="form-group">
+          <label for="booking-contact">Контакт для связи</label>
+          <input type="text" id="booking-contact" name="contact" placeholder="Telegram или email" required />
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Подтвердить заявку</button>
+      </form>
+      <div class="booking-success" id="booking-success" hidden>
+        <h3>Заявка принята</h3>
+        <p>Наш консьерж свяжется с вами в течение 15 минут для подтверждения удобного времени.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Libraries: Three.js, Lenis (slow smooth scroll), GSAP + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
